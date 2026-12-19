@@ -118,7 +118,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Reliance Ajio — India's 2nd Largest Fashion E-commerce",
     image: "/images/ajio.png",
     description:
-      "Crash rate 98.79% → 99.91% (~1,600 weekly crashes eliminated). Cold start ↓20%, screen load ↓25%, 60 FPS at 10K+ items.",
+      "Crash-free rate 98.79% → 99.91%\n↓ ~1,600 weekly crashes eliminated\n↓ 20% cold start\n↓ 25% screen load\n60 FPS at 10K+ items",
     brands: [],
     tech: ["React Native", "Swift", "SwiftUI", "UIKit", "TypeScript"],
     role: "FDE — React Native and iOS",
@@ -128,7 +128,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Darden — $13.2B Restaurant Chain Platform",
     image: "/images/darden.png",
     description:
-      "Auth defects ↓40% across 11 brands, 2,200+ locations. Owned reservation, menu, order tracking, curbside, waitlist end-to-end.",
+      "↓ 40% auth defects\n11 brands · 2,200+ locations\nOwned reservation, menu, order tracking, curbside and waitlist end-to-end",
     brands: [
       { name: "Olive Garden", url: "https://www.olivegarden.com" },
       {
@@ -152,7 +152,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Talenzap — Skills Contest Video Platform",
     image: "/images/talenzap.png",
     description:
-      "Launched to 1,000+ users by clearing P0 blockers. Offline-first caching cut cold-start ~35%. Open-source expo-video-cache: 1,000+ weekly downloads.",
+      "1,000+ users at launch with P0 blockers cleared\n↓ ~35% cold start with offline-first caching\n1,000+ weekly downloads on open-source expo-video-cache",
     brands: [],
     tech: ["React Native", "Expo", "TypeScript", "Swift", "Video Streaming"],
     role: "",
@@ -162,7 +162,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "MyJobDrop — Belgian Job Portal",
     image: "/images/mjd.png",
     description:
-      "Full-stack platform serving 100+ companies and 1,000+ professionals. End-to-end delivery in a 3-person team.",
+      "100+ companies · 1,000+ professionals\nFull-stack end-to-end delivery by a 3-person team",
     brands: [],
     tech: ["React Native", "Flutter", "Next.js", "FastAPI", "AWS", "Terraform"],
     role: "",
@@ -172,7 +172,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Trovey — Australian Travel & Itinerary App",
     image: "/images/trovey.png",
     description:
-      "Custom renderer replacing Konva RN Web. Native-smooth 60 FPS on complex itinerary views across iOS/Android.",
+      "Custom renderer replacing Konva RN Web\n60 FPS on complex itinerary views across iOS and Android",
     brands: [],
     tech: ["React Native", "Expo", "NestJS", "TypeScript"],
     role: "",
@@ -182,7 +182,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Jio Design System — 500M+ Downloads Ecosystem",
     image: "/images/jio.png",
     description:
-      "iOS pod size ↓50%, UI bugs ↓40%. Powers 10+ apps across 500M+ download ecosystem.",
+      "↓ 50% iOS pod size\n↓ 40% UI bugs\nPowers 10+ apps across a 500M+ download ecosystem",
     brands: [],
     tech: ["Swift", "SwiftUI", "Figma"],
     role: "",
@@ -209,9 +209,10 @@ export const EXPERIENCES: readonly Experience[] = [
     role: "Senior AI-Native Mobile Engineer",
     period: "Sep 2026 — Present",
     impact: [
-      "Leading the LANDERS.ph mobile app, with the system design built for million-user scale: content-versioned caching loads layouts and static content from cache and calls the API only when a version changes, removing most redundant requests.",
-      "Designed stale-while-revalidate data flow for listings, product pages and search: instant render from cache, a 5-second stale window, background revalidation, and back/forward navigation that never refetches.",
-      "Architected an offline-first experience with prefetching and a dedicated offline flow, so core journeys stay usable on weak or no connectivity.",
+      "LANDERS.ph: UX, performance and analytics, built for million-user scale.",
+      "Far fewer API calls: content loads from a versioned cache and refreshes only when it changes.",
+      "Instant product pages and search: cache first, revalidated in the background, no refetch on back/forward.",
+      "Usable on weak or no connectivity: offline-first with prefetching and a dedicated offline flow.",
     ],
     tags: ["TypeScript", "React Native", "System Design", "Offline-first"],
   },
@@ -220,10 +221,13 @@ export const EXPERIENCES: readonly Experience[] = [
     role: "Senior Software Engineer III",
     period: "Oct 2021 — Sep 2026",
     impact: [
-      "Embedded as an FDE at Reliance Ajio, leading performance optimization and brownfield migration for India's 2nd largest fashion e-commerce app, eliminating ~1,600 weekly crashes and cutting cold start by ~20% during high-traffic sale events.",
-      "Architect high-performance native modules and design systems, building a C++ JSI map clustering engine for 50K+ users and contributing to a SwiftUI design system powering 10+ apps with 500M+ downloads.",
-      "Build offline-first video architecture with expo-video-cache (1,000+ weekly downloads), cutting first contentful paint by ~40% and enabling instant HLS playback for 1,000+ users.",
-      "Drive end-to-end delivery across web and mobile platforms for global clients, reducing auth defects by ~40% across 11 restaurant brands and building full-stack solutions for international markets.",
+      "Reliance Ajio FDE: led brownfield migration, ~1,600 fewer weekly crashes, cold start down ~20%.",
+      "Built a C++ JSI map clustering engine for 50K+ users.",
+      "Shipped Jio design system for 10+ apps and 500M+ downloads: iOS pod size down 50%, UI bugs down 40%.",
+      "Authored expo-video-cache with 1,000+ weekly downloads.",
+      "Offline-first video: first contentful paint down ~40% and instant HLS playback for 1,000+ users.",
+      "Auth defects down ~40% across 11 restaurant brands.",
+      "End-to-end delivery across web, mobile and backend for global clients.",
     ],
     tags: [
       "TypeScript",
@@ -239,7 +243,7 @@ export const EXPERIENCES: readonly Experience[] = [
     role: "Software Engineer",
     period: "2020 — 2021",
     impact: [
-      "Worked as an HRMS technical Oracle EBS developer, building PL/SQL triggers and reports for enterprise HR systems.",
+      "HRMS technical Oracle EBS developer building PL/SQL triggers and reports.",
     ],
     tags: ["SQL", "PL/SQL", "Oracle EBS"],
   },
