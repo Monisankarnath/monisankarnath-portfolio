@@ -238,7 +238,6 @@ const socialImageURL = new URL("/og-image.png", Astro.url);
     </script>
     <script>
       let isTraversal = false;
-      let homeObserver: IntersectionObserver | null = null;
       let hashObserver: IntersectionObserver | null = null;
 
       document.addEventListener('astro:before-swap', ((e: any) => {
@@ -246,14 +245,10 @@ const socialImageURL = new URL("/og-image.png", Astro.url);
       }) as EventListener);
 
       function initHomepage() {
-        if (homeObserver) { homeObserver.disconnect(); homeObserver = null; }
         if (hashObserver) { hashObserver.disconnect(); hashObserver = null; }
-
-        const sections = document.querySelectorAll('.section-animate');
 
         if (isTraversal) {
           isTraversal = false;
-          sections.forEach((el) => el.classList.add('visible'));
           const hash = window.location.hash.substring(1);
           if (hash) {
             const target = document.getElementById(hash);
@@ -261,21 +256,6 @@ const socialImageURL = new URL("/og-image.png", Astro.url);
               requestAnimationFrame(() => target.scrollIntoView());
             }
           }
-        } else if (sections.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          homeObserver = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                  entry.target.classList.add('visible');
-                  homeObserver?.unobserve(entry.target);
-                }
-              });
-            },
-            { threshold: 0.1 }
-          );
-          sections.forEach((el) => homeObserver!.observe(el));
-        } else {
-          sections.forEach((el) => el.classList.add('visible'));
         }
 
         const hashSections = document.querySelectorAll('section[id]');

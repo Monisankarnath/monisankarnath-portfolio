@@ -98,11 +98,11 @@ if (currentIndex !== -1) {
 
       {
         frontmatter.tags.length > 0 && (
-          <div class="tags">
+          <ul class="inline-list tags" aria-label="Tags">
             {frontmatter.tags.map((tag) => (
-              <span class="tag mono">{tag}</span>
+              <li class="mono">{tag}</li>
             ))}
-          </div>
+          </ul>
         )
       }
     </header>
@@ -159,19 +159,7 @@ if (currentIndex !== -1) {
   }
 
   .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
     margin-top: var(--space-4);
-  }
-
-  .tag {
-    font-size: var(--text-xs);
-    color: var(--color-text-muted);
-    background-color: var(--color-bg-surface);
-    padding: var(--space-1) var(--space-3);
-    border-radius: 9999px;
-    border: 1px solid var(--color-border);
   }
 
   .content {

@@ -116,6 +116,8 @@ body {
   padding: 0;
   font-family: var(--font-sans);
   font-size: var(--text-body);
+  /* 500 matches how the old single-weight font file rendered body text */
+  font-weight: 500;
   line-height: 1.65;
   color: var(--color-text-primary);
   background-color: var(--color-bg-primary);
@@ -318,6 +320,44 @@ code,
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
+}
+
+/* Headline results: a large number with a short label */
+.highlight {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.highlight-value {
+  font-size: var(--text-h2);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.highlight-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Plain-text list (tech stack, tags) separated by dots, instead of pills */
+.inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.inline-list > li:not(:last-child)::after {
+  content: "·";
+  margin-left: var(--space-2);
 }
 
 /* Screen reader only */

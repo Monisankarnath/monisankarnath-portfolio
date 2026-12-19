@@ -18,6 +18,12 @@ import { AWARDS } from "../config/site";
         <h3 class="award-name">
           {award.name} <span class="at">@</span> <span class="issuer">{award.issuer}</span>
         </h3>
+        {award.highlight && (
+          <p class="highlight">
+            <span class="highlight-value">{award.highlight.value}</span>
+            <span class="highlight-label">{award.highlight.label}</span>
+          </p>
+        )}
         <p class="award-reason">{award.reason}</p>
       </a>
     ))}
@@ -81,8 +87,12 @@ import { AWARDS } from "../config/site";
   }
 
   .issuer {
-    color: var(--color-accent);
+    color: var(--color-text-secondary);
+    font-weight: 500;
   }
+
+
+
 
   .award-reason {
     font-size: var(--text-small);

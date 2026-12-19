@@ -129,13 +129,13 @@ if (currentIndex !== -1) {
           <div class="sidebar-top">
             <div class="sidebar-section">
               <h3 class="sidebar-title mono">Tech Stack</h3>
-              <div class="tech-stack">
+              <ul class="inline-list" aria-label="Tech stack">
                 {
                   frontmatter.tags.map((tag) => (
-                    <span class="tech-badge mono">{tag}</span>
+                    <li class="mono">{tag}</li>
                   ))
                 }
-              </div>
+              </ul>
             </div>
           </div>
 
@@ -340,20 +340,6 @@ if (currentIndex !== -1) {
 
   .toc-link.depth-3 {
     padding-left: var(--space-4);
-  }
-
-  .tech-stack {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-  }
-
-  .tech-badge {
-    font-size: var(--text-xs);
-    color: var(--color-text-secondary);
-    background: var(--color-bg-surface);
-    padding: var(--space-1) var(--space-2);
-    border-radius: 4px;
   }
 
   .main-content {

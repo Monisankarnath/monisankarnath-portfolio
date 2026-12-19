@@ -11,8 +11,8 @@ const projects = PERSONAL_PROJECTS;
   </header>
 
   <div class="project-list">
-    {projects.map((project, index) => (
-      <article class={`project-card ${index % 2 === 1 ? 'reverse' : ''}`}>
+    {projects.map((project) => (
+      <article class="project-card">
         {project.liveUrl && (
           <a
             href={project.liveUrl}
@@ -181,7 +181,7 @@ const projects = PERSONAL_PROJECTS;
 
   .tag {
     font-size: var(--text-xs);
-    color: var(--color-accent);
+    color: var(--color-text-muted);
     white-space: nowrap;
   }
 
@@ -217,24 +217,10 @@ const projects = PERSONAL_PROJECTS;
 
     .project-card {
       display: grid;
-      grid-template-columns: 3fr 2fr;
+      grid-template-columns: 2fr 3fr;
       align-items: center;
       border-radius: 0;
       box-shadow: none;
-    }
-
-    .project-card.reverse {
-      grid-template-columns: 2fr 3fr;
-    }
-
-    .project-card.reverse .project-image-wrap {
-      order: 2;
-    }
-
-    .project-card.reverse .project-content {
-      order: 1;
-      align-items: flex-start;
-      text-align: left;
     }
 
     .project-card:hover {
@@ -242,21 +228,8 @@ const projects = PERSONAL_PROJECTS;
       transform: none;
     }
 
-    .project-tags {
-      justify-content: flex-end;
-    }
-
-    .project-card.reverse .project-tags,
-    .project-card.reverse .project-brands {
-      justify-content: flex-start;
-    }
-
-    .project-card.reverse .project-desc-card {
-      margin-left: 0;
-      margin-right: calc(-1 * var(--space-12));
-    }
-
     .project-image-wrap {
+      order: 2;
       position: relative;
       inset: auto;
       border-radius: 0.5rem;
@@ -279,20 +252,17 @@ const projects = PERSONAL_PROJECTS;
     }
 
     .project-content {
-      padding: 0 var(--space-6) 0 0;
-      gap: var(--space-3);
-      align-items: flex-end;
-      text-align: right;
-    }
-
-    .project-card.reverse .project-content {
+      order: 1;
       padding: 0 0 0 var(--space-6);
+      gap: var(--space-3);
+      align-items: flex-start;
+      text-align: left;
     }
 
     .project-desc-card {
       padding: var(--space-6);
       border-radius: 0.5rem;
-      margin-left: calc(-1 * var(--space-12));
+      margin-right: calc(-1 * var(--space-12));
     }
   }
 

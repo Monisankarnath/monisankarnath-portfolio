@@ -16,42 +16,9 @@ import { SEO } from "../config/site";
   <div class="container">
     <Hero />
     <Experience />
-    <div class="section-animate"><BentoGrid /></div>
-    <div class="section-animate"><Projects /></div>
-    <div class="section-animate"><Awards /></div>
-
-    <div class="section-animate">
-      <Footer />
-    </div>
+    <BentoGrid />
+    <Projects />
+    <Awards />
+    <Footer />
   </div>
 </Layout>
-
-<style is:global>
-  .section-animate {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-    animation: section-fallback 0.8s 1.5s forwards;
-  }
-
-  .section-animate.visible {
-    opacity: 1;
-    transform: translateY(0);
-    animation: none;
-  }
-
-  @keyframes section-fallback {
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .section-animate {
-      opacity: 1;
-      transform: none;
-      animation: none;
-    }
-  }
-</style>

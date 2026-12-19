@@ -21,11 +21,11 @@ import { EXPERIENCES } from "../config/site";
           ))}
         </ul>
         {exp.tags.length > 0 && (
-          <div class="tags-row">
+          <ul class="inline-list tags-row" aria-label="Tech stack">
             {exp.tags.map((tag) => (
-              <span class="exp-tag mono">{tag}</span>
+              <li class="mono">{tag}</li>
             ))}
-          </div>
+          </ul>
         )}
       </article>
     ))}
@@ -85,7 +85,8 @@ import { EXPERIENCES } from "../config/site";
   }
 
   .company {
-    color: var(--color-accent);
+    color: var(--color-text-secondary);
+    font-weight: 500;
   }
 
   .period {
@@ -93,6 +94,10 @@ import { EXPERIENCES } from "../config/site";
     color: var(--color-text-muted);
     margin: var(--space-1) 0 var(--space-6);
   }
+
+
+
+
 
   .impact-list {
     list-style: none;
@@ -116,25 +121,12 @@ import { EXPERIENCES } from "../config/site";
     position: absolute;
     left: 0;
     top: 0;
-    color: var(--color-accent);
+    color: var(--color-text-muted);
     font-size: var(--text-xs);
     line-height: 1.85;
   }
 
   .tags-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
     margin-top: var(--space-6);
-  }
-
-  .exp-tag {
-    font-size: var(--text-xs);
-    padding: 2px var(--space-2);
-    background-color: color-mix(in srgb, var(--color-accent) 8%, transparent);
-    border: 1px solid color-mix(in srgb, var(--color-accent) 15%, transparent);
-    border-radius: 9999px;
-    color: var(--color-accent);
-    white-space: nowrap;
   }
 </style>

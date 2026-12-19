@@ -193,6 +193,8 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
 // EXPERIENCE
 // ============================================
 
+export type Highlight = { value: string; label: string };
+
 export type Experience = {
   company: string;
   role: string;
@@ -250,6 +252,8 @@ export type Award = {
   name: string;
   issuer: string;
   reason: string;
+  /** Headline result shown large under the award name. */
+  highlight?: Highlight;
   href: string;
 };
 
@@ -259,6 +263,7 @@ export const AWARDS: readonly Award[] = [
     issuer: "GeekyAnts",
     reason:
       "Geospatial map performance optimization on Alarmas — C++ JSI clustering pipeline rendering 1,000+ live devices at 60 FPS.",
+    highlight: { value: "1,000+", label: "live devices at 60 FPS" },
     href: "/case-studies/react-native-gps-map-scaling-performance",
   },
   {
@@ -266,6 +271,7 @@ export const AWARDS: readonly Award[] = [
     issuer: "GeekyAnts",
     reason:
       "Authored expo-video-cache — an open-source HLS caching library for React Native, used in production with 500+ weekly downloads.",
+    highlight: { value: "500+", label: "weekly downloads" },
     href: "/case-studies/expo-video-ios-offline-caching",
   },
 ];

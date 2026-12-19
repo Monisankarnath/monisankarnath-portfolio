@@ -39,11 +39,11 @@ const { name, tagline, npmUrl, spiUrl, githubUrl, tech, stats } = Astro.props;
   <p class="card-tagline">{tagline}</p>
 
   {tech.length > 0 && (
-    <div class="tech-row">
+    <ul class="inline-list" aria-label="Tech stack">
       {tech.map((t) => (
-        <span class="tech-pill mono">{t}</span>
+        <li class="mono">{t}</li>
       ))}
-    </div>
+    </ul>
   )}
 
   {stats && (
@@ -66,15 +66,6 @@ const { name, tagline, npmUrl, spiUrl, githubUrl, tech, stats } = Astro.props;
     display: flex;
     flex-direction: column;
     gap: var(--space-4);
-    padding: var(--space-6);
-    background-color: var(--color-bg-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 0.75rem;
-    transition: border-color var(--transition-fast);
-  }
-
-  .oss-card:hover {
-    border-color: rgba(255, 255, 255, 0.08);
   }
 
   .card-top {
@@ -117,22 +108,6 @@ const { name, tagline, npmUrl, spiUrl, githubUrl, tech, stats } = Astro.props;
     color: var(--color-text-secondary);
     margin: 0;
     line-height: 1.5;
-  }
-
-  .tech-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-  }
-
-  .tech-pill {
-    font-size: var(--text-xs);
-    padding: 2px var(--space-2);
-    background-color: color-mix(in srgb, var(--color-accent) 8%, transparent);
-    border: 1px solid color-mix(in srgb, var(--color-accent) 15%, transparent);
-    border-radius: 9999px;
-    color: var(--color-accent);
-    white-space: nowrap;
   }
 
   .stats-row {
