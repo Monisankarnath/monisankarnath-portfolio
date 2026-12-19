@@ -81,7 +81,7 @@ export const PROJECTS = {
     npm: "https://www.npmjs.com/package/expo-video-cache",
     tech: ["Swift", "React Native", "Expo", "iOS", "TypeScript"],
     stats: {
-      downloads: "500+ weekly",
+      downloads: "1000+ weekly",
       stars: "3",
       lastUpdated: "Feb 2026",
     },
@@ -115,13 +115,13 @@ export type ProfessionalProject = {
 
 export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
   {
-    name: "Ajio — India's 2nd Largest Fashion E-commerce",
+    name: "Reliance Ajio — India's 2nd Largest Fashion E-commerce",
     image: "/images/ajio.png",
     description:
       "Crash rate 98.79% → 99.91% (~1,600 weekly crashes eliminated). Cold start ↓20%, screen load ↓25%, 60 FPS at 10K+ items.",
     brands: [],
     tech: ["React Native", "Swift", "SwiftUI", "UIKit", "TypeScript"],
-    role: "React Native and iOS developer",
+    role: "FDE — React Native and iOS",
     liveUrl: "https://www.ajio.com/",
   },
   {
@@ -152,7 +152,7 @@ export const PERSONAL_PROJECTS: readonly ProfessionalProject[] = [
     name: "Talenzap — Skills Contest Video Platform",
     image: "/images/talenzap.png",
     description:
-      "Launched to 1,000+ users by clearing P0 blockers. Offline-first caching cut cold-start ~35%. Open-source expo-video-cache: 500+ weekly downloads.",
+      "Launched to 1,000+ users by clearing P0 blockers. Offline-first caching cut cold-start ~35%. Open-source expo-video-cache: 1,000+ weekly downloads.",
     brands: [],
     tech: ["React Native", "Expo", "TypeScript", "Swift", "Video Streaming"],
     role: "",
@@ -205,23 +205,24 @@ export type Experience = {
 
 export const EXPERIENCES: readonly Experience[] = [
   {
-    company: "Devxconsultancy",
-    role: "Senior Mobile Engineer",
+    company: "Devx AI Labs",
+    role: "Senior AI-Native Mobile Engineer",
     period: "Sep 2026 — Present",
     impact: [
-      "Led LANDERS.ph mobile app, driving UX, performance & analytics with 99.5% crash-free sessions and 99.0% crash-free users.",
-      "Driving app scalability & reliability through performance optimization, analytics accuracy, and efficient caching.",
+      "Leading the LANDERS.ph mobile app, with the system design built for million-user scale: content-versioned caching loads layouts and static content from cache and calls the API only when a version changes, removing most redundant requests.",
+      "Designed stale-while-revalidate data flow for listings, product pages and search: instant render from cache, a 5-second stale window, background revalidation, and back/forward navigation that never refetches.",
+      "Architected an offline-first experience with prefetching and a dedicated offline flow, so core journeys stay usable on weak or no connectivity.",
     ],
-    tags: ["TypeScript", "React Native"],
+    tags: ["TypeScript", "React Native", "System Design", "Offline-first"],
   },
   {
     company: "GeekyAnts",
     role: "Senior Software Engineer III",
     period: "Oct 2021 — Sep 2026",
     impact: [
-      "Lead performance optimization and brownfield migration for India's 2nd largest fashion e-commerce app, eliminating ~1,600 weekly crashes and cutting cold start by ~20% during high-traffic sale events.",
+      "Embedded as an FDE at Reliance Ajio, leading performance optimization and brownfield migration for India's 2nd largest fashion e-commerce app, eliminating ~1,600 weekly crashes and cutting cold start by ~20% during high-traffic sale events.",
       "Architect high-performance native modules and design systems, building a C++ JSI map clustering engine for 50K+ users and contributing to a SwiftUI design system powering 10+ apps with 500M+ downloads.",
-      "Build offline-first video architecture with expo-video-cache (500+ weekly downloads), cutting first contentful paint by ~40% and enabling instant HLS playback for 1,000+ users across 500+ studios.",
+      "Build offline-first video architecture with expo-video-cache (1,000+ weekly downloads), cutting first contentful paint by ~40% and enabling instant HLS playback for 1,000+ users.",
       "Drive end-to-end delivery across web and mobile platforms for global clients, reducing auth defects by ~40% across 11 restaurant brands and building full-stack solutions for international markets.",
     ],
     tags: [
@@ -270,8 +271,8 @@ export const AWARDS: readonly Award[] = [
     name: "Impact Contributor Award",
     issuer: "GeekyAnts",
     reason:
-      "Authored expo-video-cache — an open-source HLS caching library for React Native, used in production with 500+ weekly downloads.",
-    highlight: { value: "500+", label: "weekly downloads" },
+      "Authored expo-video-cache — an open-source HLS caching library for React Native, used in production with 1,000+ weekly downloads.",
+    highlight: { value: "1,000+", label: "weekly downloads" },
     href: "/case-studies/expo-video-ios-offline-caching",
   },
 ];
@@ -282,7 +283,7 @@ export const AWARDS: readonly Award[] = [
 
 export const BIO = {
   location: "Bangalore, India",
-  html: `I'm a Senior Mobile Engineer at <strong>Devxconsultancy</strong>, based in Bangalore, India, building mobile and web products with a focus on user experience.`,
+  html: `Senior Mobile Engineer at <strong>Devx AI Labs</strong>, Bangalore. I embed with product teams and own the outcome. At Reliance Ajio that meant ~1,600 fewer crashes every week.`,
 } as const;
 
 // ============================================
@@ -292,7 +293,7 @@ export const BIO = {
 
 export const HERO = {
   greeting: "Hi, my name is",
-  headline: "I work on React Native at scale.",
+  headline: "I make React Native apps fast and stable at million-user scale.",
   status: `Shipping ${PROJECTS.expoVideoCache.name} v2.0`,
   /** Optional — set a URL to make the status pill a link, or leave empty for plain text. */
   statusUrl: PROJECTS.expoVideoCache.npm,
